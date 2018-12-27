@@ -1,5 +1,5 @@
 Welcome to the coretrack wiki!
 
-This wiki provides Documentation and more for the CoreTrack Project
+This wiki provides documentation and more for the CoreTrack project
 
 
