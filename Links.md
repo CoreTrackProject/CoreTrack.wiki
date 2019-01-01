@@ -1,4 +1,4 @@
-
+OpenCV:
 https://docs.opencv.org/3.4/d7/d8b/tutorial_py_lucas_kanade.html
 https://www.learnopencv.com/object-tracking-using-opencv-cpp-python/
 https://docs.opencv.org/3.1.0/d5/dab/tutorial_sfm_trajectory_estimation.html
@@ -19,3 +19,7 @@ https://www.youtube.com/watch?v=08GTGfNneCI
 https://www.youtube.com/watch?v=tzO245uWQxA
 https://avisingh599.github.io/vision/monocular-vo/
 http://www.hessmer.org/blog/2010/08/17/monocular-visual-odometry/
+
+
+Vulkan:
+https://imgur.com/a/Ly21Q
