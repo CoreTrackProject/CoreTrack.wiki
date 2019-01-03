@@ -28,3 +28,8 @@ Vulkan:
 
 
 https://imgur.com/a/Ly21Q
+
+Wikipedia:
+
+
+https://en.wikipedia.org/wiki/Hungarian_notation#Examples
