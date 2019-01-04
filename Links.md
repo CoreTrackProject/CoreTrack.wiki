@@ -28,6 +28,7 @@ Vulkan:
 
 
 https://imgur.com/a/Ly21Q
+https://www.khronos.org/files/vulkan11-reference-guide.pdf
 
 Wikipedia:
 
