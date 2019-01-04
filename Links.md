@@ -33,3 +33,9 @@ Wikipedia:
 
 
 https://en.wikipedia.org/wiki/Hungarian_notation#Examples
+
+
+Github:
+
+
+https://stackoverflow.com/questions/19055122/how-to-recover-lost-commits-after-git-submodule-update-and-checkout
