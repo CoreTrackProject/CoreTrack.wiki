@@ -47,4 +47,5 @@ Other:
 http://www.morethantechnical.com/2012/02/07/structure-from-motion-and-3d-reconstruction-on-the-easy-in-opencv-2-3-w-code/
 
 https://stackoverflow.com/questions/21968303/3d-from-2d-images-emgu
+
 http://guerilla-di.org/tracksperanto/
